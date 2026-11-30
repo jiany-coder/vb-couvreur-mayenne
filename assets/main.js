@@ -1,0 +1,5 @@
+(function(){var b=document.querySelector('.burger'),n=document.getElementById('nav');
+if(b&&n){b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)})}
+document.querySelectorAll('button.top[data-sub]').forEach(function(btn){btn.addEventListener('click',function(){var s=btn.nextElementSibling;var o=s.classList.toggle('open');btn.setAttribute('aria-expanded',o)})});
+document.querySelectorAll('form.devis').forEach(function(f){f.addEventListener('submit',function(e){var t=f.querySelector('input[name=telephone]');if(t){var d=t.value.replace(/\D/g,'');if(d.length<10){e.preventDefault();t.setCustomValidity('Indiquez un numéro de téléphone valide (10 chiffres).');t.reportValidity();t.addEventListener('input',function(){t.setCustomValidity('')},{once:true})}}})});
+})();
