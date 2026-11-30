@@ -1,7 +1,7 @@
 VB Couvreur Mayenne - site statique prêt à déployer
 =====================================================
 1) Renseigner les coordonnées (obligatoire avant mise en ligne) :
-   python3 outils/renseigner-coordonnees.py --tel "0X XX XX XX XX" --email contact@votre-domaine.fr --domaine https://www.votre-domaine.fr
+   python3 outils/renseigner-coordonnees.py --tel "06 49 16 96 38" --email contact@votre-domaine.fr --domaine https://www.votre-domaine.fr
    (remplace le téléphone, l'e-mail, le domaine dans toutes les pages, le sitemap, le robots.txt et les données structurées)
 2) Compléter /mentions-legales/ (forme juridique, SIRET, directeur de publication, hébergeur).
 3) Déployer le dossier tel quel (Cloudflare Pages, Netlify, OVH, serveur Apache/Nginx). 404.html, _headers et .htaccess sont inclus.
